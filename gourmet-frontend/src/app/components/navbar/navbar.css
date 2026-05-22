@@ -1,0 +1,21 @@
+.bg-gourmet {
+  background-color: rgb(114, 221, 120);
+}
+
+.navbar-dark .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.navbar-dark .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.search-form input {
+  min-width: 180px;
+}
+
+@media (max-width: 992px) {
+  .search-form {
+    margin-top: 1rem;
+  }
+}

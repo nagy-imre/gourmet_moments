@@ -1,0 +1,39 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-gourmet">
+  <div class="container">
+    <a class="navbar-brand fw-bold" routerLink="/">Gourmet Moments</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/">Kezdőlap</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/chefs">Séfek</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown">
+            Admin
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" routerLink="/admin/chefs">Séf lista (admin felület)</a></li>
+            <li><a class="dropdown-item" routerLink="/admin/chefs/add">Séf hozzáadása</a></li>
+            <li><a class="dropdown-item" routerLink="/admin/rentals">Bérlések</a></li>
+          </ul>
+        </li>
+
+      </ul>
+
+      <form class="d-flex search-form" role="search">
+        <input class="form-control me-2" type="search" placeholder="Keresés" aria-label="Keresés">
+        <button class="btn btn-outline-light" type="submit">Keresés</button>
+      </form>
+    </div>
+  </div>
+</nav>

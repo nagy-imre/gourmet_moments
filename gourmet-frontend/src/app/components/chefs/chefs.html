@@ -1,0 +1,31 @@
+<div class="container py-4">
+  <h2 class="mb-4">Bérelhető séfek</h2>
+
+  <input 
+    type="text" 
+    class="form-control form-control-lg mb-4 shadow-sm"
+    placeholder="🔍 Keresés név vagy konyha alapján..."
+    [(ngModel)]="searchText"
+  >
+
+  <div class="row g-4">
+    @for (chef of filteredChefs(); track chef.name) {
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <div class="card shadow-sm h-100">
+
+          <img [src]="chef.image" class="card-img-top" alt="{{ chef.name }}">
+
+          <div class="card-body">
+            <h5 class="card-title">{{ chef.name }}</h5>
+            <p class="text-muted mb-2">{{ chef.cuisine }}</p>
+
+            <a class="btn btn-primary w-100" [href]="'/chef/' + chef.id">
+              Részletek
+            </a>
+          </div>
+
+        </div>
+      </div>
+    }
+  </div>
+</div>

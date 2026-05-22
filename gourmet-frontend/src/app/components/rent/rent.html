@@ -1,0 +1,41 @@
+<div class="container py-4">
+  <div class="card shadow-sm p-4 mx-auto" style="max-width: 600px;">
+    <h2 class="mb-4">Séf bérlése</h2>
+
+    <form [formGroup]="rentForm" (ngSubmit)="submit()">
+
+      <div class="mb-3">
+        <label class="form-label">Név</label>
+        <input type="text" class="form-control form-control-lg" formControlName="name">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control form-control-lg" formControlName="email">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Telefonszám</label>
+        <input type="text" class="form-control form-control-lg" formControlName="phone">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Séf neve</label>
+        <input type="text" class="form-control form-control-lg" formControlName="chef">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Dátum</label>
+        <input type="date" class="form-control form-control-lg" formControlName="date">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Megjegyzés</label>
+        <textarea class="form-control form-control-lg" rows="3" formControlName="message"></textarea>
+      </div>
+
+      <button class="btn btn-primary btn-lg w-100">Bérlés leadása</button>
+
+    </form>
+  </div>
+</div>

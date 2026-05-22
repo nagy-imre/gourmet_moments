@@ -1,0 +1,30 @@
+.bg-gourmet {
+  background-color: rgb(114, 221, 120);
+}
+
+.navbar-dark .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.navbar-dark .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.hero-section {
+  min-height: 60vh;
+  background: linear-gradient(
+      135deg,
+      rgba(114, 221, 120, 0.9),
+      rgba(60, 160, 80, 0.9)
+    )
+}
+
+.hero-section p {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
