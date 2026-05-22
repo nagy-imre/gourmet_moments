@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.CostController">
+
+    <top>
+        <Label text="Chef koltsegek 2025"
+               style="-fx-font-size: 22px; -fx-padding: 10;" />
+    </top>
+
+    <center>
+        <TableView fx:id="tableView">
+            <columns>
+                <TableColumn fx:id="colId" text="Id" prefWidth="80"/>
+                <TableColumn fx:id="colChef" text="Chef" prefWidth="150"/>
+                <TableColumn fx:id="colDate" text="Datum" prefWidth="120"/>
+                <TableColumn fx:id="colCategory" text="Kategoria" prefWidth="150"/>
+                <TableColumn fx:id="colAmount" text="Osszeg" prefWidth="100"/>
+                <TableColumn fx:id="colNote" text="Megjegyzes" prefWidth="200"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <GridPane hgap="10" vgap="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10" />
+            </padding>
+            
+            <columnConstraints>
+                <ColumnConstraints percentWidth="16"/>
+                <ColumnConstraints percentWidth="16"/>
+                <ColumnConstraints percentWidth="16"/>
+                <ColumnConstraints percentWidth="16"/>
+                <ColumnConstraints percentWidth="16"/>
+                <ColumnConstraints percentWidth="20"/>
+            </columnConstraints>
+
+            <Label text="Chef neve:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="chefNameField" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+
+            <Label text="Datum:" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+            <TextField fx:id="dateField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Kategoria:" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+            <ComboBox fx:id="categoryBox" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+
+            <Label text="Osszeg:" GridPane.rowIndex="0" GridPane.columnIndex="3"/>
+            <TextField fx:id="amountField" GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+
+            <Label text="Megjegyzes:" GridPane.rowIndex="0" GridPane.columnIndex="4"/>
+            <TextField fx:id="noteField" GridPane.rowIndex="1" GridPane.columnIndex="4"/>
+
+            <Button fx:id="addButton"
+                    text="Hozzaadas"
+                    GridPane.rowIndex="1"
+                    GridPane.columnIndex="5"/>
+        </GridPane>
+    </bottom>
+
+</BorderPane>
